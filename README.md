@@ -1,3 +1,9 @@
+## Interactive portfolio demo
+
+[**Interactive adaptation — open in browser**](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop)
+
+This is a browser-only, synthetic-data demonstration of the project concept. It is not a deployment of the original backend, database or model. [View the complete project library](https://smriti2303.github.io/smriti-portfolio/#all).
+
 Project Name: E-commerce Website
 Overview
 This repository hosts the codebase for an E-commerce Website—a comprehensive online shopping platform developed using HTML, CSS, and JavaScript. It encompasses various pages, including Home, Shop, Blog, About, Contact, and a Cart page, catering to a seamless shopping experience.
