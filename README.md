@@ -7,6 +7,7 @@
 A curated storefront for practical desk and lifestyle essentials: browse and filter, compare products and create a budget-based bundle for work, study or travel.
 
 - Distinct, mobile-first storefront with images, separate views, smooth transitions, reduced-motion support, and opt-in feedback sounds.
+- Shareable bundle-plan downloads, selected fulfillment-time receipts and a sample completed-order return request.
 - Product details, search, stock limits per basket, favourites and up to three-item comparisons.
 - Guest checkout, up-front totals, demo promo code DIRECT10, payment success/failure recovery, sample receipt downloads, order history, status progression and reordering.
 - Clearly labelled sample email/phone-code verification. The public demo does not collect contact details, submit real orders or move money.
